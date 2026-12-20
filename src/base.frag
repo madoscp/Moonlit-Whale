@@ -1,6 +1,6 @@
 in vec2 vUV;
 out vec4 outColor;
-uniform sampler2D sea,rig,locks,eye,tail,halo;
+uniform sampler2D sea,rig,locks,eye,tail,halo,coast;
 vec3 art(vec2 p){return textureLod(sea,p/stage,0.).rgb;}
 vec3 sampleSharp(vec2 p){
     // 4 bilinear taps of a cubic reconstruction approximate a continuous pan.
@@ -97,15 +97,6 @@ float ocean(vec2 p){
     w*=1.-slab(x,225.,303.,5.)*sm(307.,313.,y);
     w*=1.-slab(x,1076.,1105.,5.)*slab(y,251.,308.,5.);
     w*=1.-sm(1053.,1059.,x)*sm(299.,305.,y);
-    // Behind individual balusters the reflection remains visible.
-    if(y>361. && x<477.){
-        float g=mod(x-73.+.025*(y-385.),52.7);
-        float gap=sm(11.,17.,min(g,52.7-g));
-        g=mod(x-312.+.02*(y-382.),50.3);
-        if(x>300.)gap=sm(12.,18.,min(g,50.3-g));
-        float hole=max(slab(x,47.,199.,3.),slab(x,307.,473.,3.));
-        w+=hole*gap*sm(370.,378.,y)*sm(431.-x*.04,426.-x*.04,y);
-    }
     return clamp(w,0.,1.);
 }
 vec2 waterFlow(vec2 p){
@@ -176,7 +167,11 @@ void main(){
     vec2 p=vUV*stage, q=p;
     float x=p.x,y=p.y;
     vec4 weight=textureLod(rig,vUV,0.);
-    float sw=ocean(p);
+    // Screen-locked masks: open water, moving foliage / fabric, and water through the balusters.
+    ivec2 ij=ivec2(vUV*vec2(3840.,2160.));
+    vec3 cover=vec3(0.,1.,0.);
+    if(ij.y>=800)cover=texelFetch(coast,ivec2(ij.x,ij.y-800),0).rgb;
+    float sw=max(cover.b,cover.r*ocean(p));
     vec2 delta=vec2(0.);
     if(x>444. && x<1002. && y<560.)delta=animateCharacter(p,weight);
     float pet=weight.a;
@@ -186,7 +181,8 @@ void main(){
         float tips=sm(558.,598.,y);
         delta+=pet*vec2(.94*wave1+.53*wave2+tips*1.12*wave2,.52*sin(3.*T+x*.037-.01*y));
     }
-    if(sw>0.)delta+=sw*waterFlow(p);
+    delta*=cover.g;
+    if(sw>0. && cover.b==0.)delta+=sw*waterFlow(p);
     if(y<221.){
         float c=clouds(p);
         delta+=c*vec2(5.4*sin(T+.008*y)+1.1*sin(2.*T+.01*x),.78*sin(T-.005*x));
@@ -196,12 +192,15 @@ void main(){
         vec2 uv=(p*scale4-vec2(1526.,566.))/vec2(805.,1378.);
         float anchor=textureLod(locks,uv,0.).r;
         float nearEdge=sm(654.,621.,x)*sm(176.,215.,y)*sm(554.,519.,y);
+        if(sw>0.)nearEdge*=sm(444.,469.,x);
         float sill=slab(y+.049*x,346.,371.,16.)+slab(y+.076*x,447.,467.,16.);
         float bulb=gauss(p,vec2(513.,360.),vec2(19.,15.));
         float waveX=(.27+.73*anchor)*mix(1.,.43,sill*sm(596.,526.,p.x))*(1.-.94*bulb);
         float waveY=(.29+.71*anchor)*mix(1.,.12,sill*sm(596.,526.,p.x));
         delta*=mix(vec2(1.),vec2(waveX,waveY),nearEdge);
     }
+    // The hair guide must never scale a moving wave behind the balusters.
+    if(cover.b>0.)delta=sw*waterFlow(p);
     q-=delta;
     vec3 col=dot(delta,delta)>.0000005?sampleSharp(q):art(p);
     col=eyelid(col,q);

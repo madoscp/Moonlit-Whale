@@ -1,14 +1,28 @@
 {
-  "title": "月夜鲸歌",
-  "type": "web",
-  "file": "index.html",
-  "preview": "preview.jpg",
-  "description": "月夜海岸，发光水母与缓缓起伏的鲸尾。4K · 24 秒无缝循环",
-  "contentrating": "Everyone",
-  "visibility": "private",
-  "tags": [
-    "Anime",
-    "Fantasy",
-    "Relaxing"
-  ]
+	"contentrating" : "Everyone",
+	"description" : "🐳 DeepSeek · 月夜鲸歌 | Moonlit Whale Song\n\n月亮在海面上铺了一条银色的小路。\nMoonlight traces a silver path across the sea.\n\n浅蓝大肥鱼在岸边等你，身后的鲸尾沾满了星光。\nThe little blue whale girl is waiting for you by the shore, her tail dusted with starlight.\n\n留意她和月亮之间的那片夜空，看看你能不能等到一颗流星。\nWatch the sky between her and the moon for a shooting star.\n\n愿这片安静的海，陪你度过每一个想慢下来的夜晚。\nMay this quiet sea keep you company on nights when you want to slow down.\n\n\n✨ 动态效果 | Animation Features\n\n💙 她轻轻眨眼，肩膀随着呼吸微微起伏。\nShe blinks softly, her shoulders rising and falling with each breath.\n\n🐋 鲸尾缓缓摆动，海风吹起发丝、蝴蝶结和层层裙摆。\nHer tail sways gently as the sea breeze lifts her hair, ribbons and layered skirt.\n\n🌊 海浪缓缓推开月亮的倒影，细碎的银光在水面闪烁。\nWaves ripple through the moon’s reflection, scattering flecks of silver across the water.\n\n🪼 水母在夜色中漂浮，柔光忽明忽暗，气泡从身旁慢慢升起。\nJellyfish drift through the night, their glow pulsing softly as bubbles rise beside them.\n\n🌠 薄云缓缓飘过，星星交错闪烁，偶尔有流星划过夜空。\nWisps of cloud drift past twinkling stars, with an occasional meteor crossing the sky.\n\n🏮 串灯和灯笼映亮石板，花朵与叶片在晚风中轻轻摇曳。\nString lights and lanterns cast a warm glow on the paving stones as flowers and leaves stir in the breeze.\n\n\n⚙️ 技术信息 | Technical Details\n\n• 4K UHD（3840 × 2160）| 16:9\n• 目标帧率 60 FPS | Target frame rate of 60 FPS\n• 24 秒无缝循环 | Seamless 24-second loop\n• WebGL 2.0 实时渲染 | Real-time WebGL 2.0 rendering\n• 无声动态壁纸 | Silent animated wallpaper\n\n实际帧率取决于硬件性能、显示器刷新率和 Wallpaper Engine 设置。\nActual frame rates depend on your hardware, display refresh rate and Wallpaper Engine settings.\n\n\n🔒 安全与隐私 | Security & Privacy\n\n所有纹理和动画资源均随壁纸提供，支持离线播放。\nAll textures and animation assets are included, so the wallpaper runs offline.\n\n壁纸不含 EXE 或 DLL 文件，无需额外安装插件或程序。\nThe wallpaper contains no EXE or DLL files and requires no additional plugins or software.\n\n\n🔍 源码公开与完整性验证 | Source Code & Integrity Verification\n\nGitHub 已公开 V1.0 的渲染源码、着色器、Steam 订阅副本审计摘要及 SHA-256 校验清单。\nThe V1.0 rendering code, shaders, Steam Workshop audit summary and SHA-256 checksums are available on GitHub.\n\nV1.1 已完成本地工程自查，Steam 订阅副本将在更新送达后单独核验。\nThe local V1.1 build has been reviewed. The Steam Workshop copy will be checked separately once the update is available.\n\nhttps://github.com/madoscp/Moonlit-Whale\n\n\n🎨 创作说明 | Credits\n\n原画由 ChatGPT 辅助创作，实时动画由 Codex GPT-6.3 Astra 辅助开发。\nChatGPT assisted with the artwork, and Codex GPT-6.3 Astra helped develop the real-time animation.\n\n💙 如果你喜欢这片月色，欢迎点赞、收藏，也欢迎留言告诉我你最喜欢的小细节。\nIf you enjoy this moonlit scene, feel free to rate it, add it to your favorites or tell me which little detail you love most.\n\n感谢你的支持！\nThank you for your support!\n\n\nV1.1 · 海浪与石栏杆修复\nV1.1 · Waves and Railing Fix\n\n修复了石栏杆跟着海浪一起晃动的问题，重新划分了 8 处栏杆间隙中的海水和石材。\nFixed the swaying stone railing by separating the water from the stone in all eight gaps.\n\n固定了近处灯笼、串灯线缆和建筑边缘的位置，保留自然的明暗变化。\nNearby lanterns, light cables and architectural edges now stay in place while the lighting continues to change.\n\n原画清晰度、角色动画和海面波光保持不变。\nThe original image clarity, character animation and shimmering reflections are unchanged.",
+	"file" : "index.html",
+	"general" : 
+	{
+		"properties" : 
+		{
+			"schemecolor" : 
+			{
+				"order" : 0,
+				"text" : "ui_browse_properties_scheme_color",
+				"type" : "color",
+				"value" : "0.1568627450980392 0.32941176470588235 0.6509803921568628"
+			}
+		}
+	},
+	"preview" : "preview.gif",
+	"ratingsex" : "none",
+	"ratingviolence" : "none",
+	"tags" : [ "Anime" ],
+	"title" : "DeepSeek 月夜鲸歌 · 浅蓝大肥鱼【4K 60FPS | WebGL 实时渲染】",
+	"type" : "web",
+	"version" : 0,
+	"visibility" : "public",
+	"workshopid" : "3855318678",
+	"workshopurl" : "steam://url/CommunityFilePage/3855318678"
 }

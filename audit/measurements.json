@@ -1,0 +1,504 @@
+{
+  "workshopID": "3855318678",
+  "appID": "431960",
+  "release": "V1.1",
+  "fromTime": "2026-12-20T20:40:22+08:00",
+  "toTime": "2026-12-20T20:43:13+08:00",
+  "record": {
+    "size": "37850804",
+    "timeupdated": "1797768993",
+    "manifest": "987577570930737906",
+    "latest_timeupdated": "1797768993",
+    "latest_manifest": "987577570930737906"
+  },
+  "steamBytes": 37850804,
+  "localBytes": 36927815,
+  "oldMain": "a03aa408857d7442b7da4b8ad13c5fc0efc66adc",
+  "metadata": {
+    "fieldsVsLocal": [
+      "description",
+      "general",
+      "preview",
+      "ratingsex",
+      "ratingviolence",
+      "tags",
+      "title",
+      "version",
+      "visibility",
+      "workshopid",
+      "workshopurl"
+    ],
+    "fieldsVsEditor": [
+      "snapshotformat",
+      "snapshotoverlay",
+      "version"
+    ],
+    "v10Changed": [
+      "animation.js",
+      "assets/moonlight.js",
+      "cover.jpg",
+      "index.html",
+      "preview.gif",
+      "project.json"
+    ],
+    "v10Added": [
+      "assets/coast.png",
+      "preview.jpg"
+    ],
+    "v10Removed": []
+  },
+  "media": {
+    "pngs": {
+      "sea": {
+        "bytes": 11599181,
+        "sha256": "8df82f1d2bd0b143ab3410bc2b418f28b5f0a2763bbb636e7235b3c66b3dc689",
+        "size": [
+          3840,
+          2160
+        ],
+        "mode": "RGB",
+        "idat": 177
+      },
+      "rig": {
+        "bytes": 651277,
+        "sha256": "5a7ff31917cc7494a72dccc84cf787559e3271ebce221b15609c71917cfdb9fd",
+        "size": [
+          3840,
+          2160
+        ],
+        "mode": "RGBA",
+        "idat": 10
+      },
+      "locks": {
+        "bytes": 1816486,
+        "sha256": "2ee72c4cc689c4b60b7182de4cc7eef8a7345762a1bb0a7dfac5c8e259d6ed14",
+        "size": [
+          805,
+          1378
+        ],
+        "mode": "RGBA",
+        "idat": 28
+      },
+      "eye": {
+        "bytes": 233992,
+        "sha256": "425a5191f3012c069825c1a2ce398cffc326b2cb4178ccc1291b6a747d3cb8b3",
+        "size": [
+          3230,
+          150
+        ],
+        "mode": "RGB",
+        "idat": 4
+      },
+      "tail": {
+        "bytes": 476660,
+        "sha256": "e340b400329e15517976ba5bc1db705a732fec32981b71c5ff9e8990c7b99033",
+        "size": [
+          800,
+          1160
+        ],
+        "mode": "RGBA",
+        "idat": 8
+      },
+      "halo": {
+        "bytes": 34179,
+        "sha256": "cfacfd3e0c18034515fb0cda4e3e69d5b56ab26d75637b814d9e247db3bf58cc",
+        "size": [
+          800,
+          1160
+        ],
+        "mode": "RGB",
+        "idat": 1
+      },
+      "jelly": {
+        "bytes": 198137,
+        "sha256": "07207b7dede2e63437661db748d877fe5f6addf15a89a0d0f89e91617b77d674",
+        "size": [
+          512,
+          576
+        ],
+        "mode": "RGBA",
+        "idat": 4
+      },
+      "coast": {
+        "bytes": 294714,
+        "sha256": "edadcd30ec27446a2550336b88cbd5808b72c73dbfbfe717aac2d41ca11a2705",
+        "size": [
+          3840,
+          1360
+        ],
+        "mode": "RGB",
+        "idat": 5
+      }
+    },
+    "embeddedAssignmentExact": true,
+    "embeddedBytes": 20406284,
+    "embeddedSHA256": "cac2ab91811195b4067331704d4d060e9179660f2b73d0d1083fc6f3887df81d",
+    "JPEG": {
+      "cover.jpg": {
+        "size": [
+          1920,
+          1080
+        ],
+        "bytes": 1069004,
+        "sha256": "cd6e303afa52dd59c1dd356fcb520424d7faef6bad21e2e1da143e9cf228c7a3",
+        "app0": "JFIF"
+      },
+      "preview.jpg": {
+        "size": [
+          512,
+          288
+        ],
+        "bytes": 87528,
+        "sha256": "a00bcbebb305741a15675f495c97f22278989c21f17adff3875ceeed713b98aa",
+        "app0": "JFIF"
+      }
+    },
+    "preview": {
+      "sha256": "3824d21233d5491c2aa41bb90f591498449f1d39e3b406da6edd3a0ff7834326",
+      "version": "GIF89a",
+      "size": [
+        160,
+        160
+      ],
+      "frames": 50,
+      "extensions": {
+        "NETSCAPE2.0": 1,
+        "control": 50
+      },
+      "total_ms": 2000,
+      "delays_ms": {
+        "40": 50
+      },
+      "decodedRGBA": "9c3c9f08958504e593137f2f487092a40796eb5586afc8ea0e922caaa710f8da",
+      "trailerAtEOF": true
+    }
+  },
+  "review": {
+    "patterns": {
+      "network": "https?://|wss?://|ftp:|@import|\\b(fetch|XMLHttpRequest|WebSocket|WebTransport|EventSource|sendBeacon|RTC\\w+|importScripts)\\b",
+      "files": "file:|[a-z]:\\\\|\\\\\\\\|\\b(FileReader|localStorage|sessionStorage|indexedDB|cookie|caches|navigator|requestFileSystem|show\\w+Picker|FileSystem\\w*|createObjectURL|clipboard|download)\\b",
+      "execution": "\\b(eval|(?-i:Function)|WebAssembly|Worker|SharedWorker|serviceWorker|import|require|innerHTML|outerHTML|insertAdjacentHTML|postMessage|window\\.open|document\\.write|iframe|embed|setTimeout|setInterval)\\b",
+      "system": "\\b(keydown|keypress|keyup|onkey\\w+|pointermove|mouse\\w+|gamepad|mediaDevices|permissions|Notification|AudioContext|geolocation|electron|ActiveXObject|process|child_process|spawn|powershell|shellExecute|window\\.external|wallpaperRegister\\w+)\\b",
+      "control_chars": "[\\u202a-\\u202e\\u2066-\\u2069\\u200b\\u200c\\u200d\\ufeff]"
+    },
+    "hits": {
+      "network": [],
+      "files": [],
+      "execution": [],
+      "system": [],
+      "control_chars": []
+    },
+    "syntax": "v24.18.0",
+    "manuallyReviewed": [
+      [
+        5,
+        "const options = new URLSearchParams(location.search);"
+      ],
+      [
+        27,
+        "gl.shaderSource(s,shaderSource(prefix+ext)); gl.compileShader(s);"
+      ],
+      [
+        53,
+        "const data=atob(raw), bytes=new Uint8Array(data.length);"
+      ],
+      [
+        55,
+        "const tex=await createImageBitmap(new Blob([bytes],{type:'image/png'}),{premultiplyAlpha:'none',colorSpaceConversion:'none'});"
+      ],
+      [
+        101,
+        "document.addEventListener('visibilitychange',playback);"
+      ],
+      [
+        102,
+        "window.wallpaperPropertyListener = {setPaused(v){paused=!!v;playback();}};"
+      ],
+      [
+        103,
+        "canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();cancelAnimationFrame(raf);});"
+      ],
+      [
+        104,
+        "canvas.addEventListener('webglcontextrestored',()=>location.reload());"
+      ]
+    ],
+    "sources": {
+      "src/uniforms.glsl": "77d23a60fbe03932652c1ffac04f294f35590de97861c0470a40468895f623f3",
+      "src/base.vert": "8b39987b3a033de060f19aaa23f9783b0bcd87f1e4a5a083fb507bf8aa6b4b1b",
+      "src/base.frag": "710235bff36fb5a8c8ae867e73a2b81b66456a4c8b66ddd3b3b66182cb6c9c58",
+      "src/foams.vert": "268bed5c9a150c287164bdb96ca4ce27f44ce7ba8bee5e119e1e6accf941a955",
+      "src/foams.frag": "6d97bd01fb96d7a097b4ad2d4d74e19194dbabff86c36a4dc6173c5934c07192",
+      "src/sprites.json": "b97450434c2396adc0b5aca80678e58ca93ef399237b370d5de2dfb3dafa7aac",
+      "src/web.js": "7005918c87d8c1d1dd8646bb957d59a60851c9df7bdc14113f328fd14b8fbc30"
+    }
+  },
+  "browserChecks": [
+    {
+      "mode": "offline",
+      "started": "2026-12-20T20:41:10+08:00",
+      "browser": "Chrome/159.0.8154.112",
+      "init": {
+        "local": 0,
+        "session": 0,
+        "cookie": 0,
+        "idb": 0,
+        "cache": 0
+      },
+      "online": false,
+      "image": [
+        3840,
+        2160,
+        "visible",
+        0,
+        false
+      ],
+      "playingSeconds": 24.065,
+      "clock": {
+        "frames": 1450,
+        "low": 0,
+        "high": 23.985275999999914,
+        "loops": 1,
+        "last": 0.1519759999999053
+      },
+      "pauseCounts": [
+        1450,
+        1450,
+        1509
+      ],
+      "pausePassed": true,
+      "final": {
+        "local": 0,
+        "session": 0,
+        "cookie": 0,
+        "idb": 0,
+        "cache": 0
+      },
+      "gl": [
+        0,
+        false
+      ],
+      "events": [
+        [
+          "Network.requestWillBeSent",
+          "index.html",
+          "GET"
+        ],
+        [
+          "Network.responseReceived",
+          "index.html",
+          200
+        ],
+        [
+          "Network.requestWillBeSent",
+          "assets/moonlight.js",
+          "GET"
+        ],
+        [
+          "Network.requestWillBeSent",
+          "animation.js",
+          "GET"
+        ],
+        [
+          "Network.responseReceived",
+          "assets/moonlight.js",
+          200
+        ],
+        [
+          "Network.responseReceived",
+          "animation.js",
+          200
+        ],
+        [
+          "Network.requestWillBeSent",
+          "cover.jpg",
+          "GET"
+        ],
+        [
+          "Network.responseReceived",
+          "cover.jpg",
+          200
+        ]
+      ],
+      "ended": "2026-12-20T20:41:37+08:00"
+    },
+    {
+      "mode": "online-blocked",
+      "started": "2026-12-20T20:41:38+08:00",
+      "browser": "Chrome/159.0.8154.112",
+      "init": {
+        "local": 0,
+        "session": 0,
+        "cookie": 0,
+        "idb": 0,
+        "cache": 0
+      },
+      "online": true,
+      "image": [
+        3840,
+        2160,
+        "visible",
+        0,
+        false
+      ],
+      "playingSeconds": 4.208,
+      "clock": {
+        "frames": 259,
+        "low": 0,
+        "high": 4.3004,
+        "loops": 0,
+        "last": 4.3004
+      },
+      "pauseCounts": [
+        259,
+        259,
+        319
+      ],
+      "pausePassed": true,
+      "final": {
+        "local": 0,
+        "session": 0,
+        "cookie": 0,
+        "idb": 0,
+        "cache": 0
+      },
+      "gl": [
+        0,
+        false
+      ],
+      "events": [
+        [
+          "Network.requestWillBeSent",
+          "index.html",
+          "GET"
+        ],
+        [
+          "Network.responseReceived",
+          "index.html",
+          200
+        ],
+        [
+          "Network.requestWillBeSent",
+          "assets/moonlight.js",
+          "GET"
+        ],
+        [
+          "Network.requestWillBeSent",
+          "animation.js",
+          "GET"
+        ],
+        [
+          "Network.responseReceived",
+          "assets/moonlight.js",
+          200
+        ],
+        [
+          "Network.responseReceived",
+          "animation.js",
+          200
+        ],
+        [
+          "Network.requestWillBeSent",
+          "cover.jpg",
+          "GET"
+        ],
+        [
+          "Network.responseReceived",
+          "cover.jpg",
+          200
+        ]
+      ],
+      "ended": "2026-12-20T20:41:45+08:00"
+    },
+    {
+      "mode": "online-blocked-full",
+      "started": "2026-12-20T20:42:03+08:00",
+      "browser": "Chrome/159.0.8154.112",
+      "init": {
+        "local": 0,
+        "session": 0,
+        "cookie": 0,
+        "idb": 0,
+        "cache": 0
+      },
+      "online": true,
+      "image": [
+        3840,
+        2160,
+        "visible",
+        0,
+        false
+      ],
+      "playingSeconds": 24.065,
+      "clock": {
+        "frames": 1450,
+        "low": 0,
+        "high": 23.985341999999946,
+        "loops": 1,
+        "last": 0.15194199999994495
+      },
+      "pauseCounts": [
+        1450,
+        1450,
+        1510
+      ],
+      "pausePassed": true,
+      "final": {
+        "local": 0,
+        "session": 0,
+        "cookie": 0,
+        "idb": 0,
+        "cache": 0
+      },
+      "gl": [
+        0,
+        false
+      ],
+      "events": [
+        [
+          "Network.requestWillBeSent",
+          "index.html",
+          "GET"
+        ],
+        [
+          "Network.responseReceived",
+          "index.html",
+          200
+        ],
+        [
+          "Network.requestWillBeSent",
+          "assets/moonlight.js",
+          "GET"
+        ],
+        [
+          "Network.requestWillBeSent",
+          "animation.js",
+          "GET"
+        ],
+        [
+          "Network.responseReceived",
+          "assets/moonlight.js",
+          200
+        ],
+        [
+          "Network.responseReceived",
+          "animation.js",
+          200
+        ],
+        [
+          "Network.requestWillBeSent",
+          "cover.jpg",
+          "GET"
+        ],
+        [
+          "Network.responseReceived",
+          "cover.jpg",
+          200
+        ]
+      ],
+      "ended": "2026-12-20T20:42:30+08:00"
+    }
+  ],
+  "stable": true,
+  "linksOrNamedStreams": 0
+}
